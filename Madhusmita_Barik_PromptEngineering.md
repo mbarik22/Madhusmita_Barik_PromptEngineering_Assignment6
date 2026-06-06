@@ -1,6 +1,8 @@
 # Prompt Engineering Portfolio
 Name: MADHUSMITA BARIK
+
 Date: 06-06-2026
+
 LLM Used: ChatGPT-4
 
 ## Part 1: Prompt Design & Iteration
